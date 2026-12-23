@@ -1,0 +1,16 @@
+# Goal : how to write a workflow and then print my hello 
+# workflows
+name: hello
+# on tell us when workflow show run
+on: 
+  workflow_dispatch:
+  # jobs tell what the workflow should do
+jobs:
+  say-hello:
+   runs-on: ubuntu-latest
+   steps:
+      - name: Say hello to everyone
+        run: echo "hello mittro"
+    
+  
+    
